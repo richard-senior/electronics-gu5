@@ -1,0 +1,108 @@
+SMD Component Equivalents for electronics-multi-pedal
+======================================================
+
+INTEGRATED CIRCUITS
+-------------------
+Current: CD4051B (DIP-16)
+SMD:     CD4051BM96 (SOIC-16) or CD4051BPWR (TSSOP-16)
+Notes:   SOIC-16 is easier to hand solder, TSSOP-16 is more compact
+
+Current: 40174 (DIP-16)
+SMD:     CD40174BM96 (SOIC-16) or CD40174BPWR (TSSOP-16)
+Notes:   SOIC-16 recommended for hand assembly
+
+Current: TL074 (DIP-14) - Quad op-amp, 2 instances (U1, U2)
+SMD:     TL074CDR (SOIC-14) or TL074CPWR (TSSOP-14)
+Notes:   SOIC-14 is standard, widely available
+
+TRANSISTORS
+-----------
+Current: 2N2222 (TO-92) - 6 instances (Q0-Q5)
+SMD:     MMBT2222A (SOT-23) or 2N2222A (SOT-223)
+Notes:   SOT-23 is most common SMD package, SOT-223 has better thermal performance
+
+DIODES
+------
+Current: 1N4148 (DO-35) - 13 instances (D1-D13)
+SMD:     1N4148W (SOD-123) or 1N4148WS (SOD-323)
+Notes:   SOD-123 easier to hand solder, SOD-323 more compact
+
+LEDS
+----
+Current: LED (5mm through-hole) - 5 instances (LED0-LED4)
+SMD:     0805 LED or 1206 LED
+Notes:   1206 easier to hand solder, 0805 more compact. Choose color as needed.
+
+RESISTORS
+---------
+Current: R_Small (through-hole) - 39 instances (R1-R39)
+SMD:     0805 resistor or 1206 resistor
+Notes:   1206 (3.2mm x 1.6mm) easier to hand solder
+         0805 (2.0mm x 1.25mm) more compact
+         Power rating: 1206 = 1/4W, 0805 = 1/8W
+
+POTENTIOMETERS
+--------------
+Current: R_POT_Small (through-hole) - 4 instances (RV1-RV4)
+SMD:     Bourns 3214W (top adjust) or 3224W (side adjust) trimmer
+         OR keep through-hole panel mount pots if user-accessible
+Notes:   If these are user controls, recommend keeping through-hole panel mount
+         If trim pots, use SMD trimmers
+
+CAPACITORS
+----------
+Current: C_Small (through-hole) - 16 instances (C1, C3-C16)
+SMD:     0805 or 1206 ceramic capacitor (MLCC)
+Notes:   1206 easier to hand solder
+         Check voltage rating requirements (typically 50V available)
+
+Current: CP1 (electrolytic through-hole) - 1 instance (C2)
+SMD:     SMD aluminum electrolytic (various sizes) or tantalum capacitor
+Notes:   Size depends on capacitance/voltage. Common: 6.3mm or 8mm diameter
+         Tantalum alternative: EIA 3528 (size B) or 6032 (size C)
+
+SWITCHES
+--------
+Current: SW_Push (through-hole) - 5 instances (SW0-SW4)
+SMD:     Tactile switch SMD (6mm x 6mm) or keep through-hole for panel mount
+Notes:   If panel mounted, recommend keeping through-hole
+         If PCB mounted, use 6x6mm SMD tactile switches
+
+CONNECTORS
+----------
+Current: Barrel_Jack (through-hole) - 1 instance (J1)
+SMD:     SMD barrel jack (various manufacturers) or keep through-hole
+Notes:   Through-hole recommended for mechanical strength
+
+Current: Jack (1/4" audio jacks) - 2 instances (J_IN_0, J_OUT_0)
+SMD:     N/A - These are panel mount connectors, keep through-hole
+Notes:   Must remain through-hole for mechanical mounting
+
+MECHANICAL
+----------
+Current: MountingHole_Pad, MountingHole, LOGO
+SMD:     N/A - Keep as is
+Notes:   These are PCB features, not components
+
+POWER
+-----
+Current: GND symbols
+SMD:     N/A - These are schematic symbols only
+Notes:   No physical component
+
+
+SUMMARY BY COMPONENT TYPE
+==========================
+Total components requiring SMD equivalents: ~80 components
+
+Recommended SMD packages for hand assembly:
+- ICs: SOIC packages (easier than TSSOP)
+- Passives: 1206 size (easier than 0805)
+- Transistors: SOT-23
+- Diodes: SOD-123
+
+Recommended to keep through-hole:
+- Panel mount potentiometers (RV1-RV4) if user-accessible
+- Panel mount switches (SW0-SW4)
+- Audio jacks (J_IN_0, J_OUT_0)
+- Barrel jack (J1) for mechanical strength
